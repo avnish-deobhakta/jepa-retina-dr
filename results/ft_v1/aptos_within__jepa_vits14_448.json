@@ -1,0 +1,10 @@
+{
+  "model": "jepa_vits14_448",
+  "lr": 2e-05,
+  "five_grade_auroc_macro": 0.9601964637810783,
+  "referable_auroc": 0.9888297462007252,
+  "accuracy": 0.8663028649386084,
+  "n_train": 2929,
+  "n_test": 733,
+  "minutes": 7.5
+}

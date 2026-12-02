@@ -1,0 +1,9 @@
+task,model,"frozen, linear probe","fine-tuned, all labels",gain from fine-tuning
+referable,JEPA-adapted ViT-S/14 (448),0.962,0.967,0.005
+referable,plain DINOv2 ViT-S/14 (448),0.937,0.974,0.037
+referable,RETFound-DINOv2 ViT-L/14 (224),0.941,0.945,0.004
+referable,RETFound MAE ViT-L/16 (224),0.875,0.929,0.054
+mild_vs_none,JEPA-adapted ViT-S/14 (448),0.789,0.867,0.078
+mild_vs_none,plain DINOv2 ViT-S/14 (448),0.739,0.853,0.114
+mild_vs_none,RETFound-DINOv2 ViT-L/14 (224),0.741,0.784,0.043
+mild_vs_none,RETFound MAE ViT-L/16 (224),0.639,0.732,0.093

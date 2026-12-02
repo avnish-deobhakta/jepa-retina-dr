@@ -1,0 +1,10 @@
+{
+  "model": "retfound_dinov2_vitl14_448",
+  "lr": 2e-05,
+  "five_grade_auroc_macro": 0.9307442328108866,
+  "referable_auroc": 0.9832754763557818,
+  "accuracy": 0.8403819918144612,
+  "n_train": 2929,
+  "n_test": 733,
+  "minutes": 11.7
+}

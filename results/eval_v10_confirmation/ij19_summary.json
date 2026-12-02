@@ -1,0 +1,1226 @@
+{
+  "notebook": "IJ_19_confirmation_kaggle_test_frozen v0.4",
+  "device": "cpu",
+  "gpu": null,
+  "audit": {
+    "matched": 53576,
+    "graded": 53576,
+    "frame": "undo the squeeze, crop to the retina, pad to a square",
+    "table": [
+      {
+        "index": "pool images (the target)",
+        "dark share (median)": 0.235,
+        "dark share (25th pct)": 0.221,
+        "dark share (75th pct)": 0.283,
+        "width spanned": 1.0,
+        "height spanned": 0.93,
+        "share cut off top and bottom": 0.469,
+        "distance from the pool": 0.0
+      },
+      {
+        "index": "Kaggle test, as stored",
+        "dark share (median)": 0.387,
+        "dark share (25th pct)": 0.25,
+        "dark share (75th pct)": 0.529,
+        "width spanned": 0.786,
+        "height spanned": 0.979,
+        "share cut off top and bottom": 0.042,
+        "distance from the pool": 1.116
+      },
+      {
+        "index": "Kaggle test, crop to the retina, pad to a square",
+        "dark share (median)": 0.369,
+        "dark share (25th pct)": 0.249,
+        "dark share (75th pct)": 0.474,
+        "width spanned": 0.786,
+        "height spanned": 1.0,
+        "share cut off top and bottom": 0.0,
+        "distance from the pool": 1.105
+      },
+      {
+        "index": "Kaggle test, crop to the retina, stretch to a square",
+        "dark share (median)": 0.193,
+        "dark share (25th pct)": 0.122,
+        "dark share (75th pct)": 0.213,
+        "width spanned": 1.0,
+        "height spanned": 1.0,
+        "share cut off top and bottom": 0.0,
+        "distance from the pool": 0.751
+      },
+      {
+        "index": "Kaggle test, crop to the retina, square on its height",
+        "dark share (median)": 0.369,
+        "dark share (25th pct)": 0.249,
+        "dark share (75th pct)": 0.474,
+        "width spanned": 0.786,
+        "height spanned": 1.0,
+        "share cut off top and bottom": 0.0,
+        "distance from the pool": 1.105
+      },
+      {
+        "index": "Kaggle test, undo the squeeze, crop to the retina, pad to a square",
+        "dark share (median)": 0.225,
+        "dark share (25th pct)": 0.217,
+        "dark share (75th pct)": 0.298,
+        "width spanned": 1.0,
+        "height spanned": 0.956,
+        "share cut off top and bottom": 0.417,
+        "distance from the pool": 0.108
+      },
+      {
+        "index": "Kaggle test, undo the squeeze, crop to the retina, square on its height",
+        "dark share (median)": 0.182,
+        "dark share (25th pct)": 0.033,
+        "dark share (75th pct)": 0.212,
+        "width spanned": 1.0,
+        "height spanned": 1.0,
+        "share cut off top and bottom": 0.0,
+        "distance from the pool": 0.852
+      }
+    ],
+    "retina_span_px": 402.5,
+    "stored_sizes": {
+      "(512, 512)": 96
+    },
+    "names_shared_with_earlier_images": 0
+  },
+  "parity": {
+    "adapted_vitb14_448": [
+      0.9997398853302002,
+      0.9984197020530701
+    ],
+    "adapted_ep30_448": [
+      0.9998762607574463,
+      0.9992539286613464
+    ],
+    "adapted_seed1_448": [
+      0.99988853931427,
+      0.9994631409645081
+    ],
+    "dinov2_vits14_448": [
+      0.9996483325958252,
+      0.9983164072036743
+    ],
+    "dinov2_vitb14_448": [
+      0.9996973872184753,
+      0.9983680844306946
+    ],
+    "dinov2_vitl14_448": [
+      0.9997488260269165,
+      0.9979920983314514
+    ],
+    "retfound_dinov2_vitl14_448": [
+      0.9993900060653687,
+      0.9881169199943542
+    ],
+    "retfound_dinov2_vitl14_224": [
+      0.9982977509498596,
+      0.8466050624847412
+    ],
+    "retfound_green_392_m": [
+      1.0,
+      0.9999998807907104
+    ],
+    "green_obj_nobrset_392_m": [
+      1.0,
+      0.9999998807907104
+    ]
+  },
+  "left_out": [],
+  "outcome": "CONFIRMED",
+  "primary_cells": [
+    "BEATS",
+    "BEATS",
+    "BEATS",
+    "BEATS",
+    "BEATS",
+    "BEATS"
+  ],
+  "encoders": [
+    "adapted_vitb14_448",
+    "adapted_ep30_448",
+    "adapted_seed1_448",
+    "dinov2_vits14_448",
+    "dinov2_vitb14_448",
+    "dinov2_vitl14_448",
+    "retfound_dinov2_vitl14_448",
+    "retfound_dinov2_vitl14_224",
+    "retfound_green_392_avg",
+    "green_obj_nobrset_392_avg"
+  ],
+  "settings": {
+    "ns": [
+      50,
+      100,
+      300,
+      1000,
+      3000,
+      10000,
+      "all"
+    ],
+    "draws": {
+      "50": 10,
+      "100": 10,
+      "300": 10,
+      "1000": 10,
+      "3000": 10,
+      "10000": 5,
+      "all": 1
+    },
+    "lambdas": [
+      0.0001,
+      0.001,
+      0.01,
+      0.1,
+      1.0
+    ],
+    "cv_max": 300,
+    "min_each": 3,
+    "boots": 200,
+    "primary_ns": [
+      100,
+      300,
+      1000
+    ]
+  },
+  "verdicts": {
+    "referable | 100": {
+      "difference": [
+        0.06820728734030045,
+        0.04907976301073945,
+        0.08425388754616987
+      ],
+      "verdict": "BEATS",
+      "draws_won": "10 of 10"
+    },
+    "referable | 300": {
+      "difference": [
+        0.07734184374611018,
+        0.06345223855360863,
+        0.09029733171836603
+      ],
+      "verdict": "BEATS",
+      "draws_won": "10 of 10"
+    },
+    "referable | 1000": {
+      "difference": [
+        0.06333046941628541,
+        0.05783490380895253,
+        0.06963460713260523
+      ],
+      "verdict": "BEATS",
+      "draws_won": "10 of 10"
+    },
+    "mild_vs_none | 100": {
+      "difference": [
+        0.015824111870253222,
+        0.0037849292797146623,
+        0.028191077163919182
+      ],
+      "verdict": "BEATS",
+      "draws_won": "8 of 10"
+    },
+    "mild_vs_none | 300": {
+      "difference": [
+        0.02376606681652632,
+        0.015112944358407245,
+        0.032039465269081635
+      ],
+      "verdict": "BEATS",
+      "draws_won": "10 of 10"
+    },
+    "mild_vs_none | 1000": {
+      "difference": [
+        0.04075813727071104,
+        0.03139185655157486,
+        0.04910778378320583
+      ],
+      "verdict": "BEATS",
+      "draws_won": "10 of 10"
+    },
+    "referable | adapted ViT-B/14 minus plain ViT-B/14 | 100": {
+      "difference": [
+        0.07856032977658549,
+        0.054408188629863095,
+        0.09926537332530377
+      ],
+      "verdict": "BEATS",
+      "draws_won": "10 of 10"
+    },
+    "referable | adapted ViT-B/14 minus plain ViT-B/14 | 300": {
+      "difference": [
+        0.07167263033821787,
+        0.062323050603081805,
+        0.08295502190788777
+      ],
+      "verdict": "BEATS",
+      "draws_won": "10 of 10"
+    },
+    "referable | adapted ViT-B/14 minus plain ViT-B/14 | 1000": {
+      "difference": [
+        0.07068487556482342,
+        0.06351425922997933,
+        0.07889386137138936
+      ],
+      "verdict": "BEATS",
+      "draws_won": "10 of 10"
+    },
+    "referable | adapted ViT-B/14 minus plain ViT-B/14 | all": {
+      "difference": [
+        0.045501114939964116,
+        0.042396586910333475,
+        0.04828655457618945
+      ],
+      "verdict": "BEATS",
+      "draws_won": "1 of 1"
+    },
+    "referable | adapted ViT-S/14 minus RETFound-Green ViT-S/14 (392), authors' features | 100": {
+      "difference": [
+        0.03262645945276791,
+        0.020160843728555665,
+        0.04363951178652972
+      ],
+      "verdict": "BEATS",
+      "draws_won": "9 of 10"
+    },
+    "referable | adapted ViT-S/14 minus RETFound-Green ViT-S/14 (392), authors' features | 300": {
+      "difference": [
+        0.0587184013053499,
+        0.049816927554859516,
+        0.06759374272225192
+      ],
+      "verdict": "BEATS",
+      "draws_won": "10 of 10"
+    },
+    "referable | adapted ViT-S/14 minus RETFound-Green ViT-S/14 (392), authors' features | 1000": {
+      "difference": [
+        0.05944298006926939,
+        0.05301869981951789,
+        0.06538348148453742
+      ],
+      "verdict": "BEATS",
+      "draws_won": "10 of 10"
+    },
+    "referable | adapted ViT-S/14 minus RETFound-Green ViT-S/14 (392), authors' features | all": {
+      "difference": [
+        0.04565592405995744,
+        0.04199595524981743,
+        0.04940838967853059
+      ],
+      "verdict": "BEATS",
+      "draws_won": "1 of 1"
+    },
+    "referable | adapted ViT-S/14 minus RETFound-Green objective on our images, ViT-S/14 (392), authors' features | 100": {
+      "difference": [
+        0.03969808357439134,
+        0.02764089644464252,
+        0.05040832814572289
+      ],
+      "verdict": "BEATS",
+      "draws_won": "10 of 10"
+    },
+    "referable | adapted ViT-S/14 minus RETFound-Green objective on our images, ViT-S/14 (392), authors' features | 300": {
+      "difference": [
+        0.06604789680674063,
+        0.057451803952742485,
+        0.0732215346723377
+      ],
+      "verdict": "BEATS",
+      "draws_won": "10 of 10"
+    },
+    "referable | adapted ViT-S/14 minus RETFound-Green objective on our images, ViT-S/14 (392), authors' features | 1000": {
+      "difference": [
+        0.0650860347842667,
+        0.05813450708093853,
+        0.07197507702089094
+      ],
+      "verdict": "BEATS",
+      "draws_won": "10 of 10"
+    },
+    "referable | adapted ViT-S/14 minus RETFound-Green objective on our images, ViT-S/14 (392), authors' features | all": {
+      "difference": [
+        0.04798059390802034,
+        0.044606172533483084,
+        0.05194828563374256
+      ],
+      "verdict": "BEATS",
+      "draws_won": "1 of 1"
+    },
+    "referable | adapted ViT-S/14 minus RETFound-DINOv2 ViT-L/14 (448) | 100": {
+      "difference": [
+        0.0716291598618378,
+        0.04727443310776501,
+        0.09376383455216816
+      ],
+      "verdict": "BEATS",
+      "draws_won": "10 of 10"
+    },
+    "referable | adapted ViT-S/14 minus RETFound-DINOv2 ViT-L/14 (448) | 300": {
+      "difference": [
+        0.08868984256336206,
+        0.07759727957421017,
+        0.10097025124779208
+      ],
+      "verdict": "BEATS",
+      "draws_won": "10 of 10"
+    },
+    "referable | adapted ViT-S/14 minus RETFound-DINOv2 ViT-L/14 (448) | 1000": {
+      "difference": [
+        0.07118256735136363,
+        0.06607667654800368,
+        0.07704675129497042
+      ],
+      "verdict": "BEATS",
+      "draws_won": "10 of 10"
+    },
+    "referable | adapted ViT-S/14 minus RETFound-DINOv2 ViT-L/14 (448) | all": {
+      "difference": [
+        0.0521564771350167,
+        0.0477708626763535,
+        0.05650073059125683
+      ],
+      "verdict": "BEATS",
+      "draws_won": "1 of 1"
+    },
+    "referable | adapted ViT-S/14 minus RETFound-DINOv2 ViT-L/14 (224) | 100": {
+      "difference": [
+        0.0035041319969038587,
+        -0.02217531871235608,
+        0.025122746430679566
+      ],
+      "verdict": "INCONCLUSIVE",
+      "draws_won": "6 of 10"
+    },
+    "referable | adapted ViT-S/14 minus RETFound-DINOv2 ViT-L/14 (224) | 300": {
+      "difference": [
+        0.021761518311989282,
+        0.0099878954228058,
+        0.030508620940172423
+      ],
+      "verdict": "BEATS",
+      "draws_won": "9 of 10"
+    },
+    "referable | adapted ViT-S/14 minus RETFound-DINOv2 ViT-L/14 (224) | 1000": {
+      "difference": [
+        0.011350605947244385,
+        0.006339897335729024,
+        0.0160579604346199
+      ],
+      "verdict": "BEATS",
+      "draws_won": "9 of 10"
+    },
+    "referable | adapted ViT-S/14 minus RETFound-DINOv2 ViT-L/14 (224) | all": {
+      "difference": [
+        0.0017609335204711307,
+        -0.0015726064846301013,
+        0.005258266978311612
+      ],
+      "verdict": "MATCHES",
+      "draws_won": "1 of 1"
+    },
+    "referable | adapted ViT-S/14 minus plain DINOv2 ViT-L/14 (448) | 100": {
+      "difference": [
+        0.05850366711797611,
+        0.040767272320362466,
+        0.0747254434565102
+      ],
+      "verdict": "BEATS",
+      "draws_won": "10 of 10"
+    },
+    "referable | adapted ViT-S/14 minus plain DINOv2 ViT-L/14 (448) | 300": {
+      "difference": [
+        0.07481199913114762,
+        0.06503323059064894,
+        0.08560367692675794
+      ],
+      "verdict": "BEATS",
+      "draws_won": "10 of 10"
+    },
+    "referable | adapted ViT-S/14 minus plain DINOv2 ViT-L/14 (448) | 1000": {
+      "difference": [
+        0.055127690340063006,
+        0.048374138189138785,
+        0.06055142444306152
+      ],
+      "verdict": "BEATS",
+      "draws_won": "10 of 10"
+    },
+    "referable | adapted ViT-S/14 minus plain DINOv2 ViT-L/14 (448) | all": {
+      "difference": [
+        0.025146289147908285,
+        0.02207937982794999,
+        0.028585570942264337
+      ],
+      "verdict": "BEATS",
+      "draws_won": "1 of 1"
+    },
+    "referable | adapted ViT-B/14 minus plain DINOv2 ViT-L/14 (448) | 100": {
+      "difference": [
+        0.0809541623985367,
+        0.06130060805117488,
+        0.09456731209957184
+      ],
+      "verdict": "BEATS",
+      "draws_won": "10 of 10"
+    },
+    "referable | adapted ViT-B/14 minus plain DINOv2 ViT-L/14 (448) | 300": {
+      "difference": [
+        0.07997095913638402,
+        0.07306313673729974,
+        0.08643000392839706
+      ],
+      "verdict": "BEATS",
+      "draws_won": "10 of 10"
+    },
+    "referable | adapted ViT-B/14 minus plain DINOv2 ViT-L/14 (448) | 1000": {
+      "difference": [
+        0.06585059549491037,
+        0.0611403852191341,
+        0.07098696510883679
+      ],
+      "verdict": "BEATS",
+      "draws_won": "10 of 10"
+    },
+    "referable | adapted ViT-B/14 minus plain DINOv2 ViT-L/14 (448) | all": {
+      "difference": [
+        0.04167636835345989,
+        0.03909079007497006,
+        0.04477097542354078
+      ],
+      "verdict": "BEATS",
+      "draws_won": "1 of 1"
+    },
+    "referable | adapted ViT-B/14 minus RETFound-DINOv2 ViT-L/14 (448) | 100": {
+      "difference": [
+        0.09407965514239838,
+        0.0660370356193592,
+        0.1171928627382322
+      ],
+      "verdict": "BEATS",
+      "draws_won": "10 of 10"
+    },
+    "referable | adapted ViT-B/14 minus RETFound-DINOv2 ViT-L/14 (448) | 300": {
+      "difference": [
+        0.09384880256859846,
+        0.08250235121630473,
+        0.10920724550097213
+      ],
+      "verdict": "BEATS",
+      "draws_won": "10 of 10"
+    },
+    "referable | adapted ViT-B/14 minus RETFound-DINOv2 ViT-L/14 (448) | 1000": {
+      "difference": [
+        0.081905472506211,
+        0.07691032959118792,
+        0.08686578992111842
+      ],
+      "verdict": "BEATS",
+      "draws_won": "10 of 10"
+    },
+    "referable | adapted ViT-B/14 minus RETFound-DINOv2 ViT-L/14 (448) | all": {
+      "difference": [
+        0.0686865563405683,
+        0.06489191950843393,
+        0.07235850683276529
+      ],
+      "verdict": "BEATS",
+      "draws_won": "1 of 1"
+    },
+    "mild_vs_none | adapted ViT-B/14 minus plain ViT-B/14 | 100": {
+      "difference": [
+        0.01796184166249414,
+        0.010136176810797983,
+        0.02434486159093467
+      ],
+      "verdict": "BEATS",
+      "draws_won": "9 of 10"
+    },
+    "mild_vs_none | adapted ViT-B/14 minus plain ViT-B/14 | 300": {
+      "difference": [
+        0.026731513264250086,
+        0.01731977536970922,
+        0.03543233152694779
+      ],
+      "verdict": "BEATS",
+      "draws_won": "9 of 10"
+    },
+    "mild_vs_none | adapted ViT-B/14 minus plain ViT-B/14 | 1000": {
+      "difference": [
+        0.04072892191239689,
+        0.03188924680918906,
+        0.049442605595073574
+      ],
+      "verdict": "BEATS",
+      "draws_won": "10 of 10"
+    },
+    "mild_vs_none | adapted ViT-B/14 minus plain ViT-B/14 | all": {
+      "difference": [
+        0.07083251520244194,
+        0.06218713703041543,
+        0.07904874060592197
+      ],
+      "verdict": "BEATS",
+      "draws_won": "1 of 1"
+    },
+    "mild_vs_none | adapted ViT-S/14 minus RETFound-Green ViT-S/14 (392), authors' features | 100": {
+      "difference": [
+        0.009869708175753633,
+        -0.0019565606997146903,
+        0.023565843517568734
+      ],
+      "verdict": "MATCHES",
+      "draws_won": "7 of 10"
+    },
+    "mild_vs_none | adapted ViT-S/14 minus RETFound-Green ViT-S/14 (392), authors' features | 300": {
+      "difference": [
+        0.027485963583637463,
+        0.01544943306341218,
+        0.0382348455092945
+      ],
+      "verdict": "BEATS",
+      "draws_won": "10 of 10"
+    },
+    "mild_vs_none | adapted ViT-S/14 minus RETFound-Green ViT-S/14 (392), authors' features | 1000": {
+      "difference": [
+        0.039590463948362145,
+        0.028326762286210935,
+        0.04873933937061001
+      ],
+      "verdict": "BEATS",
+      "draws_won": "10 of 10"
+    },
+    "mild_vs_none | adapted ViT-S/14 minus RETFound-Green ViT-S/14 (392), authors' features | all": {
+      "difference": [
+        0.0684850073706752,
+        0.059663357178805776,
+        0.07663081181069006
+      ],
+      "verdict": "BEATS",
+      "draws_won": "1 of 1"
+    },
+    "mild_vs_none | adapted ViT-S/14 minus RETFound-Green objective on our images, ViT-S/14 (392), authors' features | 100": {
+      "difference": [
+        0.010200771640481577,
+        -0.0018719471652343335,
+        0.025881142721921727
+      ],
+      "verdict": "MATCHES",
+      "draws_won": "7 of 10"
+    },
+    "mild_vs_none | adapted ViT-S/14 minus RETFound-Green objective on our images, ViT-S/14 (392), authors' features | 300": {
+      "difference": [
+        0.028646213380935336,
+        0.018325336434800558,
+        0.03830181684299494
+      ],
+      "verdict": "BEATS",
+      "draws_won": "10 of 10"
+    },
+    "mild_vs_none | adapted ViT-S/14 minus RETFound-Green objective on our images, ViT-S/14 (392), authors' features | 1000": {
+      "difference": [
+        0.03750968595029584,
+        0.0262808242380243,
+        0.04682951379929722
+      ],
+      "verdict": "BEATS",
+      "draws_won": "10 of 10"
+    },
+    "mild_vs_none | adapted ViT-S/14 minus RETFound-Green objective on our images, ViT-S/14 (392), authors' features | all": {
+      "difference": [
+        0.06807998971458018,
+        0.0596770241054822,
+        0.07619450009103461
+      ],
+      "verdict": "BEATS",
+      "draws_won": "1 of 1"
+    },
+    "mild_vs_none | adapted ViT-S/14 minus RETFound-DINOv2 ViT-L/14 (448) | 100": {
+      "difference": [
+        0.012551241687692649,
+        -0.0005563782984950303,
+        0.027641824674835953
+      ],
+      "verdict": "MATCHES",
+      "draws_won": "7 of 10"
+    },
+    "mild_vs_none | adapted ViT-S/14 minus RETFound-DINOv2 ViT-L/14 (448) | 300": {
+      "difference": [
+        0.01709438808536231,
+        0.0028230641860548787,
+        0.03058544164041117
+      ],
+      "verdict": "BEATS",
+      "draws_won": "8 of 10"
+    },
+    "mild_vs_none | adapted ViT-S/14 minus RETFound-DINOv2 ViT-L/14 (448) | 1000": {
+      "difference": [
+        0.03979727304854079,
+        0.025682555999433743,
+        0.05210602246481679
+      ],
+      "verdict": "BEATS",
+      "draws_won": "10 of 10"
+    },
+    "mild_vs_none | adapted ViT-S/14 minus RETFound-DINOv2 ViT-L/14 (448) | all": {
+      "difference": [
+        0.059921189066293734,
+        0.05028745109587473,
+        0.07034049494078401
+      ],
+      "verdict": "BEATS",
+      "draws_won": "1 of 1"
+    },
+    "mild_vs_none | adapted ViT-S/14 minus RETFound-DINOv2 ViT-L/14 (224) | 100": {
+      "difference": [
+        0.022692252623542537,
+        0.007396042800064282,
+        0.03754175764462698
+      ],
+      "verdict": "BEATS",
+      "draws_won": "9 of 10"
+    },
+    "mild_vs_none | adapted ViT-S/14 minus RETFound-DINOv2 ViT-L/14 (224) | 300": {
+      "difference": [
+        0.0315359555734519,
+        0.02033977809675138,
+        0.04181339922723904
+      ],
+      "verdict": "BEATS",
+      "draws_won": "10 of 10"
+    },
+    "mild_vs_none | adapted ViT-S/14 minus RETFound-DINOv2 ViT-L/14 (224) | 1000": {
+      "difference": [
+        0.05159630767896747,
+        0.04222879518141334,
+        0.062335032889845515
+      ],
+      "verdict": "BEATS",
+      "draws_won": "10 of 10"
+    },
+    "mild_vs_none | adapted ViT-S/14 minus RETFound-DINOv2 ViT-L/14 (224) | all": {
+      "difference": [
+        0.04491695764692871,
+        0.034021887652887654,
+        0.053493148526649624
+      ],
+      "verdict": "BEATS",
+      "draws_won": "1 of 1"
+    },
+    "mild_vs_none | adapted ViT-S/14 minus plain DINOv2 ViT-L/14 (448) | 100": {
+      "difference": [
+        0.014705430249572599,
+        0.0016348860730075955,
+        0.027275971469362153
+      ],
+      "verdict": "BEATS",
+      "draws_won": "8 of 10"
+    },
+    "mild_vs_none | adapted ViT-S/14 minus plain DINOv2 ViT-L/14 (448) | 300": {
+      "difference": [
+        0.018075742729379875,
+        0.009584958936176852,
+        0.026087446492047202
+      ],
+      "verdict": "BEATS",
+      "draws_won": "9 of 10"
+    },
+    "mild_vs_none | adapted ViT-S/14 minus plain DINOv2 ViT-L/14 (448) | 1000": {
+      "difference": [
+        0.03453577999217415,
+        0.026264329847149458,
+        0.04331026087676826
+      ],
+      "verdict": "BEATS",
+      "draws_won": "10 of 10"
+    },
+    "mild_vs_none | adapted ViT-S/14 minus plain DINOv2 ViT-L/14 (448) | all": {
+      "difference": [
+        0.04488833063012265,
+        0.03661619673170377,
+        0.053631653166309544
+      ],
+      "verdict": "BEATS",
+      "draws_won": "1 of 1"
+    },
+    "mild_vs_none | adapted ViT-B/14 minus plain DINOv2 ViT-L/14 (448) | 100": {
+      "difference": [
+        0.021994856805947333,
+        0.0113899145633661,
+        0.033139145025635974
+      ],
+      "verdict": "BEATS",
+      "draws_won": "9 of 10"
+    },
+    "mild_vs_none | adapted ViT-B/14 minus plain DINOv2 ViT-L/14 (448) | 300": {
+      "difference": [
+        0.026407055361779407,
+        0.015404072353003583,
+        0.0343221151501937
+      ],
+      "verdict": "BEATS",
+      "draws_won": "10 of 10"
+    },
+    "mild_vs_none | adapted ViT-B/14 minus plain DINOv2 ViT-L/14 (448) | 1000": {
+      "difference": [
+        0.04123163754214827,
+        0.031501692876223744,
+        0.05203157058000572
+      ],
+      "verdict": "BEATS",
+      "draws_won": "10 of 10"
+    },
+    "mild_vs_none | adapted ViT-B/14 minus plain DINOv2 ViT-L/14 (448) | all": {
+      "difference": [
+        0.0639568403158981,
+        0.05422539247558329,
+        0.07473265766351325
+      ],
+      "verdict": "BEATS",
+      "draws_won": "1 of 1"
+    },
+    "mild_vs_none | adapted ViT-B/14 minus RETFound-DINOv2 ViT-L/14 (448) | 100": {
+      "difference": [
+        0.019840668244067383,
+        0.007390334478829458,
+        0.03444559824119477
+      ],
+      "verdict": "BEATS",
+      "draws_won": "10 of 10"
+    },
+    "mild_vs_none | adapted ViT-B/14 minus RETFound-DINOv2 ViT-L/14 (448) | 300": {
+      "difference": [
+        0.025425700717761845,
+        0.012132987422785617,
+        0.03790004977864373
+      ],
+      "verdict": "BEATS",
+      "draws_won": "10 of 10"
+    },
+    "mild_vs_none | adapted ViT-B/14 minus RETFound-DINOv2 ViT-L/14 (448) | 1000": {
+      "difference": [
+        0.04649313059851491,
+        0.03348436105385186,
+        0.05927271561082227
+      ],
+      "verdict": "BEATS",
+      "draws_won": "10 of 10"
+    },
+    "mild_vs_none | adapted ViT-B/14 minus RETFound-DINOv2 ViT-L/14 (448) | all": {
+      "difference": [
+        0.07898969875206918,
+        0.06757781938650627,
+        0.0896089645292978
+      ],
+      "verdict": "BEATS",
+      "draws_won": "1 of 1"
+    }
+  },
+  "curves": {
+    "referable": [
+      {
+        "index": "JEPA-adapted ViT-B/14 (448)",
+        "50": 0.79,
+        "100": 0.814,
+        "300": 0.869,
+        "1000": 0.9,
+        "3000": 0.918,
+        "10000": 0.928,
+        "all": 0.936
+      },
+      {
+        "index": "JEPA-adapted ViT-S/14, run 0 (448)",
+        "50": 0.768,
+        "100": 0.789,
+        "300": 0.861,
+        "1000": 0.886,
+        "3000": 0.905,
+        "10000": 0.914,
+        "all": 0.919
+      },
+      {
+        "index": "JEPA-adapted ViT-S/14, run 1 (448)",
+        "50": 0.778,
+        "100": 0.794,
+        "300": 0.866,
+        "1000": 0.892,
+        "3000": 0.909,
+        "10000": 0.917,
+        "all": 0.921
+      },
+      {
+        "index": "plain DINOv2 ViT-S/14 (448)",
+        "50": 0.709,
+        "100": 0.724,
+        "300": 0.786,
+        "1000": 0.826,
+        "3000": 0.85,
+        "10000": 0.868,
+        "all": 0.879
+      },
+      {
+        "index": "plain DINOv2 ViT-B/14 (448)",
+        "50": 0.713,
+        "100": 0.736,
+        "300": 0.797,
+        "1000": 0.829,
+        "3000": 0.861,
+        "10000": 0.879,
+        "all": 0.891
+      },
+      {
+        "index": "plain DINOv2 ViT-L/14 (448)",
+        "50": 0.697,
+        "100": 0.733,
+        "300": 0.789,
+        "1000": 0.834,
+        "3000": 0.866,
+        "10000": 0.884,
+        "all": 0.895
+      },
+      {
+        "index": "RETFound-DINOv2 ViT-L/14 (448)",
+        "50": 0.708,
+        "100": 0.72,
+        "300": 0.775,
+        "1000": 0.818,
+        "3000": 0.836,
+        "10000": 0.856,
+        "all": 0.868
+      },
+      {
+        "index": "RETFound-DINOv2 ViT-L/14 (224)",
+        "50": 0.738,
+        "100": 0.788,
+        "300": 0.842,
+        "1000": 0.878,
+        "3000": 0.898,
+        "10000": 0.911,
+        "all": 0.918
+      },
+      {
+        "index": "RETFound-Green ViT-S/14 (392), authors' features",
+        "50": 0.731,
+        "100": 0.759,
+        "300": 0.805,
+        "1000": 0.83,
+        "3000": 0.847,
+        "10000": 0.866,
+        "all": 0.874
+      },
+      {
+        "index": "RETFound-Green objective on our images, ViT-S/14 (392), authors' features",
+        "50": 0.726,
+        "100": 0.752,
+        "300": 0.797,
+        "1000": 0.824,
+        "3000": 0.843,
+        "10000": 0.863,
+        "all": 0.872
+      }
+    ],
+    "mild_vs_none": [
+      {
+        "index": "JEPA-adapted ViT-B/14 (448)",
+        "50": 0.554,
+        "100": 0.543,
+        "300": 0.583,
+        "1000": 0.615,
+        "3000": 0.661,
+        "10000": 0.706,
+        "all": 0.732
+      },
+      {
+        "index": "JEPA-adapted ViT-S/14, run 0 (448)",
+        "50": 0.556,
+        "100": 0.537,
+        "300": 0.572,
+        "1000": 0.608,
+        "3000": 0.635,
+        "10000": 0.687,
+        "all": 0.716
+      },
+      {
+        "index": "JEPA-adapted ViT-S/14, run 1 (448)",
+        "50": 0.554,
+        "100": 0.535,
+        "300": 0.576,
+        "1000": 0.609,
+        "3000": 0.635,
+        "10000": 0.685,
+        "all": 0.709
+      },
+      {
+        "index": "plain DINOv2 ViT-S/14 (448)",
+        "50": 0.537,
+        "100": 0.52,
+        "300": 0.55,
+        "1000": 0.568,
+        "3000": 0.591,
+        "10000": 0.63,
+        "all": 0.654
+      },
+      {
+        "index": "plain DINOv2 ViT-B/14 (448)",
+        "50": 0.536,
+        "100": 0.525,
+        "300": 0.556,
+        "1000": 0.574,
+        "3000": 0.594,
+        "10000": 0.635,
+        "all": 0.661
+      },
+      {
+        "index": "plain DINOv2 ViT-L/14 (448)",
+        "50": 0.529,
+        "100": 0.521,
+        "300": 0.556,
+        "1000": 0.574,
+        "3000": 0.592,
+        "10000": 0.642,
+        "all": 0.668
+      },
+      {
+        "index": "RETFound-DINOv2 ViT-L/14 (448)",
+        "50": 0.527,
+        "100": 0.524,
+        "300": 0.557,
+        "1000": 0.569,
+        "3000": 0.596,
+        "10000": 0.633,
+        "all": 0.653
+      },
+      {
+        "index": "RETFound-DINOv2 ViT-L/14 (224)",
+        "50": 0.526,
+        "100": 0.513,
+        "300": 0.543,
+        "1000": 0.557,
+        "3000": 0.587,
+        "10000": 0.63,
+        "all": 0.668
+      },
+      {
+        "index": "RETFound-Green ViT-S/14 (392), authors' features",
+        "50": 0.535,
+        "100": 0.526,
+        "300": 0.547,
+        "1000": 0.569,
+        "3000": 0.59,
+        "10000": 0.615,
+        "all": 0.644
+      },
+      {
+        "index": "RETFound-Green objective on our images, ViT-S/14 (392), authors' features",
+        "50": 0.533,
+        "100": 0.526,
+        "300": 0.546,
+        "1000": 0.571,
+        "3000": 0.588,
+        "10000": 0.613,
+        "all": 0.644
+      }
+    ]
+  },
+  "paired": [
+    {
+      "task": "referable",
+      "comparison": "adapted ViT-S/14 (average) minus plain ViT-S/14",
+      "50": "+0.064 (0.046 to 0.082) BEATS",
+      "100": "+0.068 (0.049 to 0.084) BEATS",
+      "300": "+0.077 (0.063 to 0.090) BEATS",
+      "1000": "+0.063 (0.058 to 0.070) BEATS",
+      "3000": "+0.057 (0.052 to 0.062) BEATS",
+      "10000": "+0.047 (0.043 to 0.050) BEATS",
+      "all": "+0.041 (0.037 to 0.044) BEATS"
+    },
+    {
+      "task": "referable",
+      "comparison": "adapted ViT-B/14 minus plain ViT-B/14",
+      "50": "+0.077 (0.066 to 0.090) BEATS",
+      "100": "+0.079 (0.054 to 0.099) BEATS",
+      "300": "+0.072 (0.062 to 0.083) BEATS",
+      "1000": "+0.071 (0.064 to 0.079) BEATS",
+      "3000": "+0.057 (0.051 to 0.062) BEATS",
+      "10000": "+0.048 (0.045 to 0.052) BEATS",
+      "all": "+0.046 (0.042 to 0.048) BEATS"
+    },
+    {
+      "task": "referable",
+      "comparison": "adapted ViT-S/14 minus RETFound-Green ViT-S/14 (392), authors' features",
+      "50": "+0.042 (0.026 to 0.057) BEATS",
+      "100": "+0.033 (0.020 to 0.044) BEATS",
+      "300": "+0.059 (0.050 to 0.068) BEATS",
+      "1000": "+0.059 (0.053 to 0.065) BEATS",
+      "3000": "+0.060 (0.055 to 0.065) BEATS",
+      "10000": "+0.050 (0.046 to 0.054) BEATS",
+      "all": "+0.046 (0.042 to 0.049) BEATS"
+    },
+    {
+      "task": "referable",
+      "comparison": "adapted ViT-S/14 minus RETFound-Green objective on our images, ViT-S/14 (392), authors' features",
+      "50": "+0.047 (0.033 to 0.062) BEATS",
+      "100": "+0.040 (0.028 to 0.050) BEATS",
+      "300": "+0.066 (0.057 to 0.073) BEATS",
+      "1000": "+0.065 (0.058 to 0.072) BEATS",
+      "3000": "+0.064 (0.057 to 0.073) BEATS",
+      "10000": "+0.053 (0.049 to 0.057) BEATS",
+      "all": "+0.048 (0.045 to 0.052) BEATS"
+    },
+    {
+      "task": "referable",
+      "comparison": "adapted ViT-S/14 minus RETFound-DINOv2 ViT-L/14 (448)",
+      "50": "+0.065 (0.047 to 0.079) BEATS",
+      "100": "+0.072 (0.047 to 0.094) BEATS",
+      "300": "+0.089 (0.078 to 0.101) BEATS",
+      "1000": "+0.071 (0.066 to 0.077) BEATS",
+      "3000": "+0.071 (0.065 to 0.078) BEATS",
+      "10000": "+0.059 (0.054 to 0.066) BEATS",
+      "all": "+0.052 (0.048 to 0.057) BEATS"
+    },
+    {
+      "task": "referable",
+      "comparison": "adapted ViT-S/14 minus RETFound-DINOv2 ViT-L/14 (224)",
+      "50": "+0.035 (0.018 to 0.054) BEATS",
+      "100": "+0.004 (-0.022 to 0.025) INCONCLUSIVE",
+      "300": "+0.022 (0.010 to 0.031) BEATS",
+      "1000": "+0.011 (0.006 to 0.016) BEATS",
+      "3000": "+0.009 (0.005 to 0.014) BEATS",
+      "10000": "+0.004 (0.001 to 0.009) BEATS",
+      "all": "+0.002 (-0.002 to 0.005) MATCHES"
+    },
+    {
+      "task": "referable",
+      "comparison": "adapted ViT-S/14 minus plain DINOv2 ViT-L/14 (448)",
+      "50": "+0.076 (0.061 to 0.091) BEATS",
+      "100": "+0.059 (0.041 to 0.075) BEATS",
+      "300": "+0.075 (0.065 to 0.086) BEATS",
+      "1000": "+0.055 (0.048 to 0.061) BEATS",
+      "3000": "+0.041 (0.036 to 0.045) BEATS",
+      "10000": "+0.031 (0.028 to 0.035) BEATS",
+      "all": "+0.025 (0.022 to 0.029) BEATS"
+    },
+    {
+      "task": "referable",
+      "comparison": "adapted ViT-B/14 minus plain DINOv2 ViT-L/14 (448)",
+      "50": "+0.092 (0.079 to 0.106) BEATS",
+      "100": "+0.081 (0.061 to 0.095) BEATS",
+      "300": "+0.080 (0.073 to 0.086) BEATS",
+      "1000": "+0.066 (0.061 to 0.071) BEATS",
+      "3000": "+0.052 (0.047 to 0.056) BEATS",
+      "10000": "+0.044 (0.041 to 0.047) BEATS",
+      "all": "+0.042 (0.039 to 0.045) BEATS"
+    },
+    {
+      "task": "referable",
+      "comparison": "adapted ViT-B/14 minus RETFound-DINOv2 ViT-L/14 (448)",
+      "50": "+0.081 (0.064 to 0.097) BEATS",
+      "100": "+0.094 (0.066 to 0.117) BEATS",
+      "300": "+0.094 (0.083 to 0.109) BEATS",
+      "1000": "+0.082 (0.077 to 0.087) BEATS",
+      "3000": "+0.082 (0.076 to 0.090) BEATS",
+      "10000": "+0.072 (0.066 to 0.077) BEATS",
+      "all": "+0.069 (0.065 to 0.072) BEATS"
+    },
+    {
+      "task": "mild_vs_none",
+      "comparison": "adapted ViT-S/14 (average) minus plain ViT-S/14",
+      "50": "+0.018 (0.007 to 0.029) BEATS",
+      "100": "+0.016 (0.004 to 0.028) BEATS",
+      "300": "+0.024 (0.015 to 0.032) BEATS",
+      "1000": "+0.041 (0.031 to 0.049) BEATS",
+      "3000": "+0.044 (0.030 to 0.058) BEATS",
+      "10000": "+0.056 (0.047 to 0.067) BEATS",
+      "all": "+0.059 (0.051 to 0.068) BEATS"
+    },
+    {
+      "task": "mild_vs_none",
+      "comparison": "adapted ViT-B/14 minus plain ViT-B/14",
+      "50": "+0.018 (0.004 to 0.031) BEATS",
+      "100": "+0.018 (0.010 to 0.024) BEATS",
+      "300": "+0.027 (0.017 to 0.035) BEATS",
+      "1000": "+0.041 (0.032 to 0.049) BEATS",
+      "3000": "+0.067 (0.055 to 0.082) BEATS",
+      "10000": "+0.071 (0.057 to 0.083) BEATS",
+      "all": "+0.071 (0.062 to 0.079) BEATS"
+    },
+    {
+      "task": "mild_vs_none",
+      "comparison": "adapted ViT-S/14 minus RETFound-Green ViT-S/14 (392), authors' features",
+      "50": "+0.020 (0.006 to 0.034) BEATS",
+      "100": "+0.010 (-0.002 to 0.024) MATCHES",
+      "300": "+0.027 (0.015 to 0.038) BEATS",
+      "1000": "+0.040 (0.028 to 0.049) BEATS",
+      "3000": "+0.045 (0.034 to 0.056) BEATS",
+      "10000": "+0.071 (0.062 to 0.080) BEATS",
+      "all": "+0.068 (0.060 to 0.077) BEATS"
+    },
+    {
+      "task": "mild_vs_none",
+      "comparison": "adapted ViT-S/14 minus RETFound-Green objective on our images, ViT-S/14 (392), authors' features",
+      "50": "+0.022 (0.007 to 0.038) BEATS",
+      "100": "+0.010 (-0.002 to 0.026) MATCHES",
+      "300": "+0.029 (0.018 to 0.038) BEATS",
+      "1000": "+0.038 (0.026 to 0.047) BEATS",
+      "3000": "+0.047 (0.038 to 0.056) BEATS",
+      "10000": "+0.072 (0.062 to 0.081) BEATS",
+      "all": "+0.068 (0.060 to 0.076) BEATS"
+    },
+    {
+      "task": "mild_vs_none",
+      "comparison": "adapted ViT-S/14 minus RETFound-DINOv2 ViT-L/14 (448)",
+      "50": "+0.028 (0.014 to 0.041) BEATS",
+      "100": "+0.013 (-0.001 to 0.028) MATCHES",
+      "300": "+0.017 (0.003 to 0.031) BEATS",
+      "1000": "+0.040 (0.026 to 0.052) BEATS",
+      "3000": "+0.039 (0.027 to 0.052) BEATS",
+      "10000": "+0.052 (0.045 to 0.061) BEATS",
+      "all": "+0.060 (0.050 to 0.070) BEATS"
+    },
+    {
+      "task": "mild_vs_none",
+      "comparison": "adapted ViT-S/14 minus RETFound-DINOv2 ViT-L/14 (224)",
+      "50": "+0.029 (0.015 to 0.043) BEATS",
+      "100": "+0.023 (0.007 to 0.038) BEATS",
+      "300": "+0.032 (0.020 to 0.042) BEATS",
+      "1000": "+0.052 (0.042 to 0.062) BEATS",
+      "3000": "+0.048 (0.036 to 0.060) BEATS",
+      "10000": "+0.056 (0.043 to 0.068) BEATS",
+      "all": "+0.045 (0.034 to 0.053) BEATS"
+    },
+    {
+      "task": "mild_vs_none",
+      "comparison": "adapted ViT-S/14 minus plain DINOv2 ViT-L/14 (448)",
+      "50": "+0.026 (0.014 to 0.038) BEATS",
+      "100": "+0.015 (0.002 to 0.027) BEATS",
+      "300": "+0.018 (0.010 to 0.026) BEATS",
+      "1000": "+0.035 (0.026 to 0.043) BEATS",
+      "3000": "+0.043 (0.027 to 0.059) BEATS",
+      "10000": "+0.044 (0.035 to 0.056) BEATS",
+      "all": "+0.045 (0.037 to 0.054) BEATS"
+    },
+    {
+      "task": "mild_vs_none",
+      "comparison": "adapted ViT-B/14 minus plain DINOv2 ViT-L/14 (448)",
+      "50": "+0.025 (0.011 to 0.038) BEATS",
+      "100": "+0.022 (0.011 to 0.033) BEATS",
+      "300": "+0.026 (0.015 to 0.034) BEATS",
+      "1000": "+0.041 (0.032 to 0.052) BEATS",
+      "3000": "+0.069 (0.057 to 0.084) BEATS",
+      "10000": "+0.064 (0.052 to 0.077) BEATS",
+      "all": "+0.064 (0.054 to 0.075) BEATS"
+    },
+    {
+      "task": "mild_vs_none",
+      "comparison": "adapted ViT-B/14 minus RETFound-DINOv2 ViT-L/14 (448)",
+      "50": "+0.027 (0.013 to 0.043) BEATS",
+      "100": "+0.020 (0.007 to 0.034) BEATS",
+      "300": "+0.025 (0.012 to 0.038) BEATS",
+      "1000": "+0.046 (0.033 to 0.059) BEATS",
+      "3000": "+0.065 (0.051 to 0.079) BEATS",
+      "10000": "+0.072 (0.063 to 0.083) BEATS",
+      "all": "+0.079 (0.068 to 0.090) BEATS"
+    }
+  ],
+  "runtime_seconds": 6747.0,
+  "run_at": "2026-11-30T07:19:47"
+}

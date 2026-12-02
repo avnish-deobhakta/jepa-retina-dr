@@ -1,0 +1,9 @@
+{
+ "notebook": "IJ_21_reanalysis v0.1",
+ "resamples": 5000,
+ "seed": 2026,
+ "messidor_by_examination": "done",
+ "minutes": 75.9,
+ "contrasts": 79,
+ "finished": "2026-11-30T18:41:41-05:00"
+}

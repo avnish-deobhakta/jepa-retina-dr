@@ -1,0 +1,10 @@
+{
+  "model": "retfound_mae_vitl16_224",
+  "lr": 8e-05,
+  "five_grade_auroc_macro": 0.9443826125533243,
+  "referable_auroc": 0.9862686106611124,
+  "accuracy": 0.8390177353342428,
+  "n_train": 2929,
+  "n_test": 733,
+  "minutes": 9.1
+}

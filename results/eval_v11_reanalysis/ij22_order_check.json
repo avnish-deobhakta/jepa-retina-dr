@@ -1,0 +1,43 @@
+{
+ "notebook": "IJ_22_score_order_check v0.1",
+ "confirmation": {
+  "images": 53576,
+  "signature": "7de7714b812e2627525694ef67d40e4e",
+  "framing": "undo the squeeze, crop to the retina, pad to a square",
+  "feature_files": 10,
+  "feature_files_matching": 10,
+  "prediction_files": 90,
+  "prediction_files_matching": 90
+ },
+ "patient_numbers": {
+  "train": 17563,
+  "test": 26788,
+  "shared": 0,
+  "examples": []
+ },
+ "external": {
+  "rows": 19521,
+  "aptos_listing_sorted": false,
+  "messidor_images": 1744,
+  "messidor_examinations": 874,
+  "messidor_both_eyes": 870,
+  "messidor_one_eye": 4
+ },
+ "order_messidor2": {
+  "images": 24,
+  "nearest_is_same": 24,
+  "median_cosine": 0.9995009899139404,
+  "lowest_cosine": 0.9980320930480957,
+  "median_best_other": 0.9754147529602051
+ },
+ "order_aptos": {
+  "images": 40,
+  "nearest_is_same": 39,
+  "median_cosine": 0.9998247623443604,
+  "lowest_cosine": 0.9984925985336304,
+  "median_best_other": 0.9685426354408264
+ },
+ "confirmation_order_verified": true,
+ "external_order_verified": false,
+ "minutes": 4.1
+}

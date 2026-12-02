@@ -1,0 +1,73 @@
+A,minus B,labels,task,"FIVE external, mean (95% interval)",verdict,held-out EyePACS (same source),deepdrid_512,idrid_512,sustech_512,messidor2,aptos
+JEPA-adapted ViT-S/14 (448),RETFound-DINOv2 ViT-L/14 (224),100%,referable,0.022 (0.017 to 0.028),BEATS,0.020*,0.019*,0.056*,0.003*,0.036*,-0.002
+JEPA-adapted ViT-S/14 (448),RETFound-DINOv2 ViT-L/14 (224),100%,mild_vs_none,0.082 (0.055 to 0.112),BEATS,0.164*,0.147*,0.096*,0.101*,0.066*,0.002
+JEPA-adapted ViT-S/14 (448),RETFound-DINOv2 ViT-L/14 (224),10%,referable,0.029 (0.021 to 0.035),BEATS,0.005,0.009*,0.096*,-0.001,0.035*,0.004
+JEPA-adapted ViT-S/14 (448),RETFound-DINOv2 ViT-L/14 (224),10%,mild_vs_none,0.066 (0.042 to 0.089),BEATS,0.081*,0.068*,0.092,0.111*,0.072*,-0.016*
+JEPA-adapted ViT-S/14 (448),RETFound-DINOv2 ViT-L/14 (224),1%,referable,-0.001 (-0.007 to 0.005),MATCHES (within 0.01),0.013,0.019*,-0.056*,0.005*,0.020*,0.006*
+JEPA-adapted ViT-S/14 (448),RETFound-DINOv2 ViT-L/14 (224),1%,mild_vs_none,0.057 (0.033 to 0.082),BEATS,0.073*,0.090*,0.017,0.138*,0.031,0.010
+JEPA-adapted ViT-S/14 (448),RETFound MAE ViT-L/16 (224),100%,referable,0.038 (0.032 to 0.044),BEATS,0.065*,0.027*,0.021*,0.002,0.168*,-0.028*
+JEPA-adapted ViT-S/14 (448),RETFound MAE ViT-L/16 (224),100%,mild_vs_none,0.134 (0.107 to 0.163),BEATS,0.062*,0.125*,0.159*,0.128*,0.148*,0.110*
+JEPA-adapted ViT-S/14 (448),RETFound MAE ViT-L/16 (224),10%,referable,0.040 (0.034 to 0.047),BEATS,0.073*,0.042*,-0.016,-0.002,0.173*,0.005
+JEPA-adapted ViT-S/14 (448),RETFound MAE ViT-L/16 (224),10%,mild_vs_none,0.127 (0.101 to 0.159),BEATS,0.037,0.102*,0.077,0.106*,0.129*,0.221*
+JEPA-adapted ViT-S/14 (448),RETFound MAE ViT-L/16 (224),1%,referable,0.089 (0.080 to 0.100),BEATS,0.141*,0.096*,-0.008,0.048*,0.196*,0.115*
+JEPA-adapted ViT-S/14 (448),RETFound MAE ViT-L/16 (224),1%,mild_vs_none,0.144 (0.122 to 0.164),BEATS,0.064*,-0.019,0.046,0.380*,0.052*,0.260*
+JEPA-adapted ViT-S/14 (448),plain DINOv2 ViT-S/14 (448),100%,referable,-0.007 (-0.009 to -0.005),MATCHES (within 0.01),0.010,-0.001,-0.004,-0.001,0.012*,-0.043*
+JEPA-adapted ViT-S/14 (448),plain DINOv2 ViT-S/14 (448),100%,mild_vs_none,0.014 (-0.005 to 0.028),MATCHES (within 0.01),0.003,0.015,0.024,-0.011,0.036*,0.004
+JEPA-adapted ViT-S/14 (448),plain DINOv2 ViT-S/14 (448),10%,referable,-0.010 (-0.015 to -0.006),WORSE,0.009,0.006,-0.042*,-0.004*,0.010,-0.021*
+JEPA-adapted ViT-S/14 (448),plain DINOv2 ViT-S/14 (448),10%,mild_vs_none,0.003 (-0.016 to 0.018),INCONCLUSIVE,0.013,0.009,0.002,-0.013,0.015,0.003
+JEPA-adapted ViT-S/14 (448),plain DINOv2 ViT-S/14 (448),1%,referable,0.019 (0.012 to 0.025),BEATS,0.043*,0.029*,-0.051*,0.006*,0.096*,0.013*
+JEPA-adapted ViT-S/14 (448),plain DINOv2 ViT-S/14 (448),1%,mild_vs_none,0.076 (0.047 to 0.099),BEATS,0.089*,0.003,0.070,0.141*,0.090*,0.077*
+JEPA-adapted ViT-S/14 (448),plain DINOv2 ViT-L/14 (224),100%,referable,0.007 (0.004 to 0.011),BEATS,0.013*,0.005*,0.012*,0.000,0.049*,-0.030*
+JEPA-adapted ViT-S/14 (448),plain DINOv2 ViT-L/14 (224),100%,mild_vs_none,0.092 (0.065 to 0.121),BEATS,0.076*,0.046*,0.144*,0.147*,0.104*,0.017*
+JEPA-adapted ViT-S/14 (448),plain DINOv2 ViT-L/14 (224),10%,referable,0.014 (0.008 to 0.018),BEATS,0.033*,0.018*,-0.004,-0.003,0.063*,-0.006*
+JEPA-adapted ViT-S/14 (448),plain DINOv2 ViT-L/14 (224),10%,mild_vs_none,0.140 (0.113 to 0.168),BEATS,0.089*,0.086*,0.180*,0.223*,0.139*,0.069*
+JEPA-adapted ViT-S/14 (448),plain DINOv2 ViT-L/14 (224),1%,referable,0.030 (0.023 to 0.036),BEATS,0.081*,0.055*,-0.041*,0.003,0.136*,-0.003
+JEPA-adapted ViT-S/14 (448),plain DINOv2 ViT-L/14 (224),1%,mild_vs_none,0.129 (0.100 to 0.154),BEATS,0.060*,0.068*,0.137*,0.271*,0.105*,0.063*
+RETFound-DINOv2 ViT-L/14 (224),plain DINOv2 ViT-L/14 (224),100%,referable,-0.015 (-0.021 to -0.010),WORSE,-0.007,-0.014*,-0.044*,-0.003*,0.013*,-0.028*
+RETFound-DINOv2 ViT-L/14 (224),plain DINOv2 ViT-L/14 (224),100%,mild_vs_none,0.009 (-0.018 to 0.042),INCONCLUSIVE,-0.088*,-0.102*,0.049,0.045,0.038,0.015*
+RETFound-DINOv2 ViT-L/14 (224),plain DINOv2 ViT-L/14 (224),10%,referable,-0.015 (-0.022 to -0.009),WORSE,0.029*,0.009*,-0.100*,-0.003,0.028*,-0.010*
+RETFound-DINOv2 ViT-L/14 (224),plain DINOv2 ViT-L/14 (224),10%,mild_vs_none,0.074 (0.054 to 0.096),BEATS,0.008,0.018,0.088*,0.112*,0.067*,0.085*
+RETFound-DINOv2 ViT-L/14 (224),plain DINOv2 ViT-L/14 (224),1%,referable,0.031 (0.024 to 0.038),BEATS,0.068*,0.037*,0.015,-0.002,0.116*,-0.009*
+RETFound-DINOv2 ViT-L/14 (224),plain DINOv2 ViT-L/14 (224),1%,mild_vs_none,0.071 (0.036 to 0.103),BEATS,-0.013,-0.022,0.120*,0.133*,0.074*,0.053*
+RETFound MAE ViT-L/16 (224),plain DINOv2 ViT-L/14 (224),100%,referable,-0.031 (-0.038 to -0.025),WORSE,-0.052*,-0.022*,-0.009,-0.002,-0.119*,-0.002
+RETFound MAE ViT-L/16 (224),plain DINOv2 ViT-L/14 (224),100%,mild_vs_none,-0.043 (-0.071 to -0.015),WORSE,0.014,-0.079*,-0.014,0.018,-0.045*,-0.093*
+RETFound MAE ViT-L/16 (224),plain DINOv2 ViT-L/14 (224),10%,referable,-0.027 (-0.034 to -0.019),WORSE,-0.040*,-0.024*,0.012,-0.001,-0.111*,-0.010
+RETFound MAE ViT-L/16 (224),plain DINOv2 ViT-L/14 (224),10%,mild_vs_none,0.012 (-0.016 to 0.038),INCONCLUSIVE,0.052*,-0.016,0.103*,0.117*,0.010,-0.153*
+RETFound MAE ViT-L/16 (224),plain DINOv2 ViT-L/14 (224),1%,referable,-0.059 (-0.069 to -0.051),WORSE,-0.060*,-0.041*,-0.033*,-0.045*,-0.060*,-0.118*
+RETFound MAE ViT-L/16 (224),plain DINOv2 ViT-L/14 (224),1%,mild_vs_none,-0.015 (-0.045 to 0.011),INCONCLUSIVE,-0.005,0.087*,0.091*,-0.110,0.053*,-0.197*
+plain DINOv2 ViT-L/14 (224),plain DINOv2 ViT-S/14 (448),100%,referable,-0.014 (-0.018 to -0.011),WORSE,-0.003,-0.006*,-0.016*,-0.001,-0.037*,-0.012*
+plain DINOv2 ViT-L/14 (224),plain DINOv2 ViT-S/14 (448),100%,mild_vs_none,-0.078 (-0.107 to -0.050),WORSE,-0.073*,-0.031*,-0.121*,-0.157*,-0.068*,-0.013*
+plain DINOv2 ViT-L/14 (224),plain DINOv2 ViT-S/14 (448),10%,referable,-0.024 (-0.029 to -0.019),WORSE,-0.024*,-0.013*,-0.038*,-0.001,-0.053*,-0.015*
+plain DINOv2 ViT-L/14 (224),plain DINOv2 ViT-S/14 (448),10%,mild_vs_none,-0.136 (-0.165 to -0.107),WORSE,-0.076*,-0.078*,-0.178*,-0.236*,-0.124*,-0.066*
+plain DINOv2 ViT-L/14 (224),plain DINOv2 ViT-S/14 (448),1%,referable,-0.011 (-0.017 to -0.004),WORSE,-0.038*,-0.027*,-0.010,0.003,-0.041*,0.016*
+plain DINOv2 ViT-L/14 (224),plain DINOv2 ViT-S/14 (448),1%,mild_vs_none,-0.052 (-0.086 to -0.017),WORSE,0.029,-0.066*,-0.067,-0.129*,-0.014,0.014
+JEPA-adapted ViT-S/14 (448),plain DINOv2 ViT-L/14 (448),100%,referable,-0.009 (-0.011 to -0.006),WORSE,-0.011*,-0.001,-0.005,-0.000,-0.017*,-0.021*
+JEPA-adapted ViT-S/14 (448),plain DINOv2 ViT-L/14 (448),100%,mild_vs_none,-0.017 (-0.035 to -0.002),WORSE,-0.012,0.024*,-0.028,-0.018,-0.061*,-0.003
+JEPA-adapted ViT-S/14 (448),plain DINOv2 ViT-L/14 (448),10%,referable,-0.011 (-0.016 to -0.008),WORSE,-0.009,0.015*,-0.048*,-0.003,-0.019*,-0.003
+JEPA-adapted ViT-S/14 (448),plain DINOv2 ViT-L/14 (448),10%,mild_vs_none,-0.023 (-0.041 to -0.006),WORSE,-0.035,0.011,-0.055*,-0.025,-0.048*,0.001
+JEPA-adapted ViT-S/14 (448),plain DINOv2 ViT-L/14 (448),1%,referable,-0.005 (-0.011 to 0.001),INCONCLUSIVE,-0.004,0.026*,-0.045*,-0.002,-0.004,0.001
+JEPA-adapted ViT-S/14 (448),plain DINOv2 ViT-L/14 (448),1%,mild_vs_none,0.003 (-0.017 to 0.022),INCONCLUSIVE,-0.029,0.019,-0.031,0.001,0.029*,-0.001
+JEPA-adapted ViT-S/14 (448),RETFound-DINOv2 ViT-L/14 (448),100%,referable,-0.000 (-0.003 to 0.004),MATCHES (within 0.01),0.016*,0.013*,0.006,0.002,0.003,-0.026*
+JEPA-adapted ViT-S/14 (448),RETFound-DINOv2 ViT-L/14 (448),100%,mild_vs_none,0.015 (-0.002 to 0.034),MATCHES (within 0.01),0.011,0.076*,0.013,0.006,-0.020,0.002
+JEPA-adapted ViT-S/14 (448),RETFound-DINOv2 ViT-L/14 (448),10%,referable,0.000 (-0.005 to 0.005),MATCHES (within 0.01),0.028*,0.018*,-0.013,-0.004,0.013*,-0.012*
+JEPA-adapted ViT-S/14 (448),RETFound-DINOv2 ViT-L/14 (448),10%,mild_vs_none,0.039 (0.016 to 0.065),BEATS,0.034,0.132*,0.062,0.004,-0.002,-0.000
+JEPA-adapted ViT-S/14 (448),RETFound-DINOv2 ViT-L/14 (448),1%,referable,0.011 (0.004 to 0.018),BEATS,0.096*,0.071*,-0.093*,-0.002,0.084*,-0.003
+JEPA-adapted ViT-S/14 (448),RETFound-DINOv2 ViT-L/14 (448),1%,mild_vs_none,0.119 (0.093 to 0.141),BEATS,0.066*,0.196*,0.033,0.185*,0.088*,0.094*
+RETFound-DINOv2 ViT-L/14 (448),plain DINOv2 ViT-L/14 (448),100%,referable,-0.009 (-0.012 to -0.005),WORSE,-0.027*,-0.015*,-0.011*,-0.002*,-0.020*,0.005
+RETFound-DINOv2 ViT-L/14 (448),plain DINOv2 ViT-L/14 (448),100%,mild_vs_none,-0.032 (-0.053 to -0.014),WORSE,-0.023,-0.052*,-0.041,-0.024,-0.041*,-0.005
+RETFound-DINOv2 ViT-L/14 (448),plain DINOv2 ViT-L/14 (448),10%,referable,-0.012 (-0.016 to -0.007),WORSE,-0.036*,-0.003,-0.035*,0.001,-0.032*,0.010*
+RETFound-DINOv2 ViT-L/14 (448),plain DINOv2 ViT-L/14 (448),10%,mild_vs_none,-0.063 (-0.090 to -0.035),WORSE,-0.069*,-0.121*,-0.117*,-0.029,-0.046*,0.001
+RETFound-DINOv2 ViT-L/14 (448),plain DINOv2 ViT-L/14 (448),1%,referable,-0.016 (-0.023 to -0.009),WORSE,-0.100*,-0.045*,0.048*,-0.000,-0.088*,0.004
+RETFound-DINOv2 ViT-L/14 (448),plain DINOv2 ViT-L/14 (448),1%,mild_vs_none,-0.116 (-0.144 to -0.088),WORSE,-0.095*,-0.177*,-0.064,-0.184*,-0.059*,-0.095*
+plain DINOv2 ViT-L/14 (448),plain DINOv2 ViT-L/14 (224),100%,referable,0.016 (0.012 to 0.020),BEATS,0.024*,0.007*,0.016*,0.000,0.066*,-0.009*
+plain DINOv2 ViT-L/14 (448),plain DINOv2 ViT-L/14 (224),100%,mild_vs_none,0.109 (0.082 to 0.140),BEATS,0.088*,0.022,0.172*,0.165*,0.165*,0.020*
+plain DINOv2 ViT-L/14 (448),plain DINOv2 ViT-L/14 (224),10%,referable,0.025 (0.020 to 0.030),BEATS,0.042*,0.003,0.044*,-0.001,0.083*,-0.003
+plain DINOv2 ViT-L/14 (448),plain DINOv2 ViT-L/14 (224),10%,mild_vs_none,0.163 (0.133 to 0.191),BEATS,0.124*,0.075*,0.235*,0.248*,0.187*,0.068*
+plain DINOv2 ViT-L/14 (448),plain DINOv2 ViT-L/14 (224),1%,referable,0.035 (0.028 to 0.041),BEATS,0.085*,0.029*,0.004,0.005*,0.141*,-0.004
+plain DINOv2 ViT-L/14 (448),plain DINOv2 ViT-L/14 (224),1%,mild_vs_none,0.126 (0.094 to 0.154),BEATS,0.088*,0.049*,0.169*,0.270*,0.076*,0.064*
+RETFound-DINOv2 ViT-L/14 (448),RETFound-DINOv2 ViT-L/14 (224),100%,referable,0.022 (0.017 to 0.028),BEATS,0.004,0.006,0.049*,0.001,0.033*,0.024*
+RETFound-DINOv2 ViT-L/14 (448),RETFound-DINOv2 ViT-L/14 (224),100%,mild_vs_none,0.067 (0.041 to 0.101),BEATS,0.153*,0.072*,0.083,0.095*,0.086*,-0.000
+RETFound-DINOv2 ViT-L/14 (448),RETFound-DINOv2 ViT-L/14 (224),10%,referable,0.028 (0.022 to 0.036),BEATS,-0.023*,-0.009*,0.109*,0.003,0.022*,0.016*
+RETFound-DINOv2 ViT-L/14 (448),RETFound-DINOv2 ViT-L/14 (224),10%,mild_vs_none,0.026 (0.002 to 0.052),BEATS,0.047*,-0.064*,0.030,0.107*,0.074*,-0.016*
+RETFound-DINOv2 ViT-L/14 (448),RETFound-DINOv2 ViT-L/14 (224),1%,referable,-0.013 (-0.020 to -0.006),WORSE,-0.082*,-0.053*,0.037*,0.007*,-0.064*,0.009*
+RETFound-DINOv2 ViT-L/14 (448),RETFound-DINOv2 ViT-L/14 (224),1%,mild_vs_none,-0.062 (-0.090 to -0.033),WORSE,0.006,-0.105*,-0.016,-0.047,-0.057*,-0.084*
