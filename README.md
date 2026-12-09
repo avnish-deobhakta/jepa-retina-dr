@@ -4,7 +4,7 @@
 
 <img src="assets/badges/confirmation_images.svg" alt="53,576 confirmation images"> <img src="assets/badges/primary.svg" alt="12 of 12 primary comparisons won"> <img src="assets/badges/unlabelled.svg" alt="53,463 unlabelled images"> <img src="assets/badges/adaptation.svg" alt="About 5 hours on one L4"> <img src="assets/badges/predeclared.svg" alt="Confirmation rule written before scoring">
 
-<img src="assets/badges/images.svg" alt="No images redistributed"> <img src="assets/badges/brset.svg" alt="BRSET rows blanked"> <img src="assets/badges/notebooks.svg" alt="42 Colab notebooks"> <img src="assets/badges/license.svg" alt="Apache 2.0">
+<img src="assets/badges/images.svg" alt="No images redistributed"> <img src="assets/badges/brset.svg" alt="BRSET rows blanked"> <img src="assets/badges/notebooks.svg" alt="47 Colab notebooks"> <img src="assets/badges/license.svg" alt="Apache 2.0">
 
 Avnish Deobhakta · Richard Rosen · Jonathan Chang · Sujai Jaipalli · Nicholas Riina · David Drucker · Gareth Lema · Tak Yee Tania Tai · Alon Harris · James C. Tsai
 
@@ -52,6 +52,16 @@ With 1,000 graded images the frozen adapted ViT-S reached **0.889**, against **0
 
 ![Fine-tuned few-label results on the confirmation set](assets/figures/figure3_finetuned_confirmation.png)
 
+## What the model sees
+
+![Where the best single internal feature responds for each lesion type, before and after adaptation](assets/figures/figure4_lesion_units.png)
+
+One IDRiD photograph per lesion type, with the graders' lesion masks outlined in white. Each colour map shows where the single internal feature that best marks that lesion responds, in plain DINOv2, after I-JEPA adaptation, and in the pixel-target control. AP is that feature's average precision in that image. After adaptation the feature lands on hard exudates, soft exudates and haemorrhages much more cleanly; microaneurysms barely change, which matches the weaker results for mild disease. Features were chosen on DDR images, and each photograph was picked by a fixed rule (the median image) before any was viewed.
+
+Across all images the best single feature reached a mean average precision of 0.41 and 0.40 after adaptation against 0.30 before (IDRiD), and 0.32 against 0.23 on held-out DDR images. This analysis was added after the main experiments and is reported as such (manuscript Supplement S21; notebooks in `notebooks/sparse_features/`).
+
+*IDRiD images: Porwal et al., Data 2018, reproduced under CC BY 4.0.*
+
 ## What the models learn from
 
 ![What each model predicts during self-supervised training](assets/figures/figure1_model_schematic.png)
@@ -70,8 +80,8 @@ Labels came only from the 33,302 EyePACS training images. No external dataset co
 
 | Folder | Contents |
 |---|---|
-| `notebooks/` | The 42 Colab notebooks as run: adaptation, evaluation, confirmation, re-analysis and checks. Text output is kept; pictures are removed. Each states its runtime and hardware in its first cell |
-| `results/` | Per-image model scores and predictions, summary tables, and the index files that fix the order of images |
+| `notebooks/` | The 42 Colab notebooks of the main study as run (adaptation, evaluation, confirmation, re-analysis and checks), and in `notebooks/sparse_features/` the 5 notebooks of the lesion-level analysis. Text output is kept; pictures are removed. Each states its runtime and hardware in its first cell |
+| `results/` | Per-image model scores and predictions, summary tables, and the index files that fix the order of images; `results/sparse_features/` holds the lesion-level results and figures, including every eligible IDRiD image in the layout of the figure above |
 | `protocol/` | The confirmation design and its two amendments as written before scoring, the re-analysis specification, the run-level reproduction table, the ordered image lists, and the map from every table and figure to its notebook |
 | `assets/` | Figures and badges for this page |
 
@@ -88,6 +98,7 @@ Open `protocol/06_results_to_notebooks.md`. It maps every table and figure to th
 | All-label ViT-B fine-tuning | `IJ_20_vitb_all_labels` | `ft_v3_vitb_all_labels` |
 | 5,000-resample intervals, reviewer re-analyses | `IJ_21_reanalysis_review_round1` | `eval_v11_reanalysis` |
 | Score-order check | `IJ_22_score_order_check` | `eval_v11_reanalysis` |
+| Figure 4, Supplement S21 (lesion-level analysis) | `SA_01`, `SA_01b`, `SA_02` | `sparse_features/` |
 
 The confirmation image list is `protocol/08_manifest_confirmation_set.csv`: each image's position, file stem, patient group and grade.
 
@@ -95,6 +106,7 @@ The confirmation image list is `protocol/08_manifest_confirmation_set.csv`: each
 
 - **Images.** Every dataset is available from its provider under its own terms. We do not redistribute images.
 - **BRSET rows.** BRSET is credentialed data on PhysioNet. Scores, grades and names at BRSET positions are blanked (NaN, -1 or empty), and lines naming BRSET images are removed. No BRSET row enters any external result in the paper.
+- **Prepared lesion images, sparse-autoencoder weights and cached patch features** from the lesion-level analysis (size; images are available from IDRiD and DDR).
 - **Feature files** (too large) and **comparator weights** (RETFound, RETFound-DINOv2, RETFound-Green and RFM are available from their authors under their own licences).
 - **Adapted encoder weights.** Not released yet.
 
