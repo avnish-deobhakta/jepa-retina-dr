@@ -1,0 +1,26 @@
+{
+ "MA": {
+  "eligible": 76,
+  "shown": "idrid_65",
+  "median_gain": 0.03827102782106076,
+  "share_positive": 0.7763157894736842
+ },
+ "HE": {
+  "eligible": 71,
+  "shown": "idrid_03",
+  "median_gain": 0.06748811991534809,
+  "share_positive": 0.7887323943661971
+ },
+ "EX": {
+  "eligible": 79,
+  "shown": "idrid_01",
+  "median_gain": 0.20593666131954735,
+  "share_positive": 0.9620253164556962
+ },
+ "SE": {
+  "eligible": 28,
+  "shown": "idrid_30",
+  "median_gain": 0.17820955719180648,
+  "share_positive": 0.8928571428571429
+ }
+}

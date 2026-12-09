@@ -1,0 +1,10 @@
+{
+ "idrid": {
+  "path": "/content/drive/MyDrive/idrid/A.%20Segmentation/A. Segmentation",
+  "images": 81
+ },
+ "ddr": {
+  "path": "/content/drive/MyDrive/ddr_dataset/ctmedtech_DDR/lesion_segmentation",
+  "images": 757
+ }
+}

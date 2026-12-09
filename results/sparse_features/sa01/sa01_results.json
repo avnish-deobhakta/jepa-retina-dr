@@ -1,0 +1,69 @@
+{
+ "verdict": "NOT SUPPORTED",
+ "primary": {
+  "jepa_s0": {
+   "diff": 0.10158858187423503,
+   "lo": 0.08444601959576949,
+   "hi": 0.11794307196643564,
+   "needed": 0.09234236283370378,
+   "met": true
+  },
+  "jepa_s1": {
+   "diff": 0.09230448428089827,
+   "lo": 0.07106986222026981,
+   "hi": 0.11804394800219502,
+   "needed": 0.09234236283370378,
+   "met": false
+  }
+ },
+ "sae_seed_spread": {
+  "plain": 0.04617118141685189,
+  "jepa_s0": 0.0029842504992170227,
+  "jepa_s1": 0.042765408415267825,
+  "pixel": 0.003827574848132065
+ },
+ "matching_usable": false,
+ "ddr_lesion_images_named_in_pool": 0,
+ "n_idrid": 81,
+ "n_ddr": 757,
+ "gpu": "Tesla T4",
+ "minutes": 80.7,
+ "cfg": {
+  "dinov2_commit": "7764ea0f912e53c92e82eb78a2a1631e92725fc8",
+  "backbone": "dinov2_vits14",
+  "img": 448,
+  "patch": 14,
+  "dim": 384,
+  "final_epoch": 30,
+  "seed": 20261208,
+  "n_train_img": 20000,
+  "n_held_img": 2000,
+  "pos_per_img": 64,
+  "extract_batch": 48,
+  "sae_k": 32,
+  "sae_dict": 6144,
+  "sae_dict_alt": 3072,
+  "sae_seeds": [
+   0,
+   1
+  ],
+  "sae_steps": 5000,
+  "sae_batch": 4096,
+  "sae_lr": 0.001,
+  "aux_k": 256,
+  "aux_coef": 0.03125,
+  "dead_after_tokens": 1000000,
+  "match_r": 0.7,
+  "screen_top": 50,
+  "n_boot": 2000,
+  "stop_ev": 0.6,
+  "stop_dead": 0.5,
+  "stop_match": 0.5,
+  "stop_probe_margin": 0.02,
+  "min_idrid": 60,
+  "min_ddr": 500,
+  "probe_neg": 300000,
+  "probe_steps": 400,
+  "n_pc": 64
+ }
+}

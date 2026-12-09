@@ -1,0 +1,61 @@
+set,contrast,measure,lesions,diff,lo,hi
+idrid,jepa_s0 minus plain,"best sparse unit, 6144 units, mean over dictionary seeds",mean of four,0.10571813127630719,0.09159592477154666,0.11881074530657472
+idrid,jepa_s0 minus plain,"best sparse unit, 768 units",mean of four,0.10093223086480618,0.085337752848167,0.11695269213389116
+idrid,jepa_s0 minus plain,"best sparse unit, 1536 units",mean of four,0.09789544066199746,0.08240158963350519,0.11405061360411009
+idrid,jepa_s0 minus plain,linear probe ceiling,mean of four,0.03486707429243824,0.013261874667294508,0.05783018298598878
+idrid,jepa_s0 minus plain,best raw dimension,mean of four,0.08220804569889689,0.06208923222098861,0.09943332159293077
+idrid,jepa_s0 minus plain,best principal component,mean of four,0.030802444123765704,0.01336505370057361,0.053585374337730654
+idrid,jepa_s0 minus plain,best sparse unit,microaneurysm,0.02112764691504343,0.009083525364956692,0.034889751844836225
+idrid,jepa_s0 minus plain,best sparse unit,haemorrhage,0.08457379390348885,0.06383361039826607,0.10596109008335215
+idrid,jepa_s0 minus plain,best sparse unit,hard exudate,0.17402372231621244,0.15473617035347453,0.1930627555022886
+idrid,jepa_s0 minus plain,best sparse unit,soft exudate,0.14314736197048422,0.09899339808968784,0.18326443199788992
+idrid,jepa_s1 minus plain,"best sparse unit, 6144 units, mean over dictionary seeds",mean of four,0.09798453612165092,0.08243450510758965,0.11609780342864805
+idrid,jepa_s1 minus plain,"best sparse unit, 768 units",mean of four,0.05828026954976562,0.039550627239494804,0.07627379220307007
+idrid,jepa_s1 minus plain,"best sparse unit, 1536 units",mean of four,0.0834291046811721,0.06890432074597559,0.09900988603441409
+idrid,jepa_s1 minus plain,linear probe ceiling,mean of four,0.036625738508875905,0.013984794235159347,0.060807986147281036
+idrid,jepa_s1 minus plain,best raw dimension,mean of four,0.08558317414066624,0.061918680850299515,0.10665459372033075
+idrid,jepa_s1 minus plain,best principal component,mean of four,0.002006287088588299,-0.012296346620263706,0.01812888187979759
+idrid,jepa_s1 minus plain,best sparse unit,microaneurysm,0.0029435206200637554,-0.009759867324090588,0.01643577520745473
+idrid,jepa_s1 minus plain,best sparse unit,haemorrhage,0.08314651264026135,0.05898408435987954,0.106096034749933
+idrid,jepa_s1 minus plain,best sparse unit,hard exudate,0.1704442686693407,0.15214139721734188,0.18945515681146202
+idrid,jepa_s1 minus plain,best sparse unit,soft exudate,0.13540384255693766,0.07587368222379094,0.2034411050230399
+idrid,pixel minus plain,"best sparse unit, 6144 units, mean over dictionary seeds",mean of four,-0.022339684356594725,-0.036479395409153986,-0.008871600548272882
+idrid,pixel minus plain,"best sparse unit, 768 units",mean of four,-0.02468129071814007,-0.04126673182635318,-0.007122709853291429
+idrid,pixel minus plain,"best sparse unit, 1536 units",mean of four,-0.03090750930018099,-0.04592443748294534,-0.013964428160590722
+idrid,pixel minus plain,linear probe ceiling,mean of four,-0.034849390263684665,-0.06314157875379513,-0.004317695825058485
+idrid,pixel minus plain,best raw dimension,mean of four,-0.052559860612261616,-0.07511047620745566,-0.03270815409874329
+idrid,pixel minus plain,best principal component,mean of four,-0.050221130661624175,-0.06539807196359712,-0.03563372029588679
+idrid,pixel minus plain,best sparse unit,microaneurysm,-0.07759680879181247,-0.09705580444060029,-0.058527854472464204
+idrid,pixel minus plain,best sparse unit,haemorrhage,-0.004600283978915376,-0.03449933436241526,0.027322632747509176
+idrid,pixel minus plain,best sparse unit,hard exudate,0.0008325084163479657,-0.022481631625516314,0.02242879971633942
+idrid,pixel minus plain,best sparse unit,soft exudate,-0.007994153071998855,-0.040452649982104995,0.02471104306039096
+ddr_test,jepa_s0 minus plain,"best sparse unit, 6144 units, mean over dictionary seeds",mean of four,0.08984831901163923,0.07454979239578494,0.10451239137910652
+ddr_test,jepa_s0 minus plain,"best sparse unit, 768 units",mean of four,0.0884390569149246,0.0725176185390229,0.10255710477933566
+ddr_test,jepa_s0 minus plain,"best sparse unit, 1536 units",mean of four,0.06196586209273053,0.048129972287086355,0.07416055127860814
+ddr_test,jepa_s0 minus plain,linear probe ceiling,mean of four,0.04436270177074553,0.0248169854980582,0.06288538615300983
+ddr_test,jepa_s0 minus plain,best raw dimension,mean of four,0.019248659190383016,-0.0009316317329250403,0.03992940978300714
+ddr_test,jepa_s0 minus plain,best principal component,mean of four,0.03018310704606178,0.01134335847960338,0.046976032856255304
+ddr_test,jepa_s0 minus plain,best sparse unit,microaneurysm,0.005380742791612991,-0.014589656284707134,0.02357286040525323
+ddr_test,jepa_s0 minus plain,best sparse unit,haemorrhage,0.142644658824697,0.11713050990309244,0.16685554181833362
+ddr_test,jepa_s0 minus plain,best sparse unit,hard exudate,0.13008711481234125,0.1096405576167194,0.1498689725262966
+ddr_test,jepa_s0 minus plain,best sparse unit,soft exudate,0.08128075961790593,0.04234780550480273,0.1196610472873785
+ddr_test,jepa_s1 minus plain,"best sparse unit, 6144 units, mean over dictionary seeds",mean of four,0.08672951576245161,0.07517187106377834,0.09784606183838465
+ddr_test,jepa_s1 minus plain,"best sparse unit, 768 units",mean of four,0.06213670785021291,0.046303904908852875,0.07522257426907437
+ddr_test,jepa_s1 minus plain,"best sparse unit, 1536 units",mean of four,0.07142984694068943,0.05848964311340728,0.08466205113509993
+ddr_test,jepa_s1 minus plain,linear probe ceiling,mean of four,0.04968108595461518,0.03428228429869922,0.06650877961236099
+ddr_test,jepa_s1 minus plain,best raw dimension,mean of four,0.042036595821934086,0.025565008770735732,0.05774595513946711
+ddr_test,jepa_s1 minus plain,best principal component,mean of four,-0.006266019339059653,-0.022143295637334345,0.011710840852395835
+ddr_test,jepa_s1 minus plain,best sparse unit,microaneurysm,0.0038030050228600454,-0.016164158568916426,0.021483783649017027
+ddr_test,jepa_s1 minus plain,best sparse unit,haemorrhage,0.10937896993974044,0.09354638345632704,0.1244717062726335
+ddr_test,jepa_s1 minus plain,best sparse unit,hard exudate,0.13996253322463437,0.11960798990919223,0.16083675243794943
+ddr_test,jepa_s1 minus plain,best sparse unit,soft exudate,0.09377355486257194,0.0598683629288971,0.12983006756218962
+ddr_test,pixel minus plain,"best sparse unit, 6144 units, mean over dictionary seeds",mean of four,-0.024726316345101057,-0.03776720258660924,-0.013051928523338167
+ddr_test,pixel minus plain,"best sparse unit, 768 units",mean of four,-0.032971503219310666,-0.0508988291241588,-0.018650233169093578
+ddr_test,pixel minus plain,"best sparse unit, 1536 units",mean of four,-0.04698410914602255,-0.061240265519771055,-0.03440741336244251
+ddr_test,pixel minus plain,linear probe ceiling,mean of four,-0.07009708024326017,-0.09278237635741744,-0.04642634453326081
+ddr_test,pixel minus plain,best raw dimension,mean of four,-0.07649901989705427,-0.09059586748738134,-0.06250517778677081
+ddr_test,pixel minus plain,best principal component,mean of four,-0.006744417665832669,-0.0205470742548805,0.007212141086290769
+ddr_test,pixel minus plain,best sparse unit,microaneurysm,-0.10435897510919194,-0.1329413437215232,-0.07927510449865524
+ddr_test,pixel minus plain,best sparse unit,haemorrhage,0.042424343492925176,0.02106032334757022,0.06442648874454883
+ddr_test,pixel minus plain,best sparse unit,hard exudate,-0.028793131545787665,-0.05664200639795994,-0.0013366973945023737
+ddr_test,pixel minus plain,best sparse unit,soft exudate,-0.008177502218349918,-0.027450705222259945,0.0090870007654859

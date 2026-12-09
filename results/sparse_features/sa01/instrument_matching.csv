@@ -1,0 +1,10 @@
+a,b,what,share_matched,median_r,live_units_a
+plain s0,plain s1,"same encoder, two dictionary seeds",0.0384,0.123,6119
+jepa_s0 s0,jepa_s0 s1,"same encoder, two dictionary seeds",0.0487,0.106,6140
+jepa_s1 s0,jepa_s1 s1,"same encoder, two dictionary seeds",0.0474,0.108,6141
+pixel s0,pixel s1,"same encoder, two dictionary seeds",0.0562,0.224,5922
+plain s0,jepa_s0 s0,plain vs adapted seed 0,0.0067,0.075,6119
+plain s0,jepa_s1 s0,plain vs adapted seed 1,0.0075,0.076,6119
+jepa_s0 s0,jepa_s1 s0,adapted seed 0 vs adapted seed 1,0.0336,0.128,6140
+plain s0,pixel s0,plain vs pixel control,0.0078,0.098,6119
+jepa_s0 s0,pixel s0,adapted seed 0 vs pixel control,0.009,0.095,6140
