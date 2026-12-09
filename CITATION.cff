@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code or these scores, please cite the repository (and the paper, once published)."
+title: "JEPA adaptation of DINOv2 for label-efficient detection of diabetic retinopathy: code, model scores and protocol files"
+type: software
+version: 1.0.0
+date-released: 2026-12-09
+license: Apache-2.0
+repository-code: "https://github.com/avnish-deobhakta/jepa-retina-dr"
+keywords: [diabetic retinopathy, self-supervised learning, I-JEPA, DINOv2, label efficiency, fundus photography]
+authors:
+  - {family-names: Deobhakta, given-names: Avnish, affiliation: "New York Eye and Ear Infirmary of Mount Sinai"}
+  - {family-names: Rosen, given-names: Richard, affiliation: "New York Eye and Ear Infirmary of Mount Sinai"}
+  - {family-names: Chang, given-names: Jonathan, affiliation: "University of Wisconsin School of Medicine and Public Health"}
+  - {family-names: Jaipalli, given-names: Sujai, affiliation: "Icahn School of Medicine at Mount Sinai"}
+  - {family-names: Riina, given-names: Nicholas, affiliation: "Icahn School of Medicine at Mount Sinai"}
+  - {family-names: Drucker, given-names: David, affiliation: "New York Eye and Ear Infirmary of Mount Sinai"}
+  - {family-names: Lema, given-names: Gareth, affiliation: "New York Eye and Ear Infirmary of Mount Sinai"}
+  - {family-names: Tai, given-names: Tak Yee Tania, affiliation: "New York Eye and Ear Infirmary of Mount Sinai"}
+  - {family-names: Harris, given-names: Alon, affiliation: "New York Eye and Ear Infirmary of Mount Sinai"}
+  - {family-names: Tsai, given-names: James C., affiliation: "New York Eye and Ear Infirmary of Mount Sinai"}
