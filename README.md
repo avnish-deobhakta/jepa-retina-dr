@@ -1,6 +1,6 @@
 # Five hours of self-supervised adaptation let a small DINOv2 do with 1,000 graded fundus photos what it used to need 33,302 for
 
-**Can a clinical group with one graphics card and a folder of unlabelled retinal photos build a diabetic retinopathy detector that needs far fewer graded images?**
+**Can a clinical group with one graphics card and a folder of unlabeled retinal photos build a diabetic retinopathy detector that needs far fewer graded images?**
 
 <img src="assets/badges/confirmation_images.svg" alt="53,576 confirmation images"> <img src="assets/badges/primary.svg" alt="12 of 12 primary comparisons won"> <img src="assets/badges/unlabelled.svg" alt="53,463 unlabelled images"> <img src="assets/badges/adaptation.svg" alt="About 5 hours on one L4"> <img src="assets/badges/predeclared.svg" alt="Confirmation rule written before scoring">
 
@@ -14,7 +14,7 @@ Avnish Deobhakta · Richard Rosen · Jonathan Chang · Sujai Jaipalli · Nichola
 
 ## In one paragraph
 
-Retinal foundation models are pre-trained on hundreds of thousands to millions of images for weeks on large clusters. We asked whether something far cheaper captures their main advantage, which is needing fewer graded images. We took **DINOv2**, a general vision model trained on natural photos, and continued training it for **about 5 hours on one NVIDIA L4** with the **I-JEPA** objective on **53,463 unlabelled fundus photographs**. No grades were used for the adaptation itself. We then wrote down, before scoring, which models would be compared, which comparisons counted and what result would count as success, and tested once on the **EyePACS Kaggle test set (53,576 images)**. **The adapted models beat their own unadapted backbones in all 12 primary comparisons**, at two model sizes, with frozen and fully fine-tuned encoders, and every 95% interval was above zero. The adapted ViT-S with 1,000 graded images reached what its backbone reached with all 33,302. **The benefit narrows when labels are plentiful**: with all labels and full fine-tuning, adapted and unadapted models are on par.
+Retinal foundation models are pre-trained on hundreds of thousands to millions of images for weeks on large clusters. We asked whether something far cheaper captures their main advantage, which is needing fewer graded images. We took **DINOv2**, a general vision model trained on natural photos, and continued training it for **about 5 hours on one NVIDIA L4** with the **I-JEPA** objective on **53,463 unlabeled fundus photographs**. No grades were used for the adaptation itself. We then wrote down, before scoring, which models would be compared, which comparisons counted and what result would count as success, and tested once on the **EyePACS Kaggle test set (53,576 images)**. **The adapted models beat their own unadapted backbones in all 12 primary comparisons**, at two model sizes, with frozen and fully fine-tuned encoders, and every 95% interval was above zero. The adapted ViT-S with 1,000 graded images reached what its backbone reached with all 33,302. **The benefit narrows when labels are plentiful**: with all labels and full fine-tuning, adapted and unadapted models are on par.
 
 ## Headline results
 
@@ -56,7 +56,7 @@ With 1,000 graded images the frozen adapted ViT-S reached **0.889**, against **0
 
 ![Where the best single internal feature responds for each lesion type, before and after adaptation](assets/figures/figure4_lesion_units.png)
 
-One IDRiD photograph per lesion type, with the graders' lesion masks outlined in white. Each colour map shows where the single internal feature that best marks that lesion responds, in plain DINOv2, after I-JEPA adaptation, and in the pixel-target control. AP is that feature's average precision in that image. After adaptation the feature lands on hard exudates, soft exudates and haemorrhages much more cleanly; microaneurysms barely change, which matches the weaker results for mild disease. Features were chosen on DDR images, and each photograph was picked by a fixed rule (the median image) before any was viewed.
+One IDRiD photograph per lesion type, with the graders' lesion masks outlined in white. Each color map shows where the single internal feature that best marks that lesion responds, in plain DINOv2, after I-JEPA adaptation, and in the pixel-target control. AP is that feature's average precision in that image. After adaptation the feature lands on hard exudates, soft exudates and hemorrhages much more cleanly; microaneurysms barely change, which matches the weaker results for mild disease. Features were chosen on DDR images, and each photograph was picked by a fixed rule (the median image) before any was viewed.
 
 Across all images the best single feature reached a mean average precision of 0.41 and 0.40 after adaptation against 0.30 before (IDRiD), and 0.32 against 0.23 on held-out DDR images. This analysis was added after the main experiments and is reported as such (manuscript Supplement S21; notebooks in `notebooks/sparse_features/`).
 
@@ -70,7 +70,7 @@ I-JEPA hides blocks of an image and asks the model to predict a compact descript
 
 ## How the study was run
 
-1. **Adapt.** Continue training DINOv2 ViT-S/14 and ViT-B/14 with I-JEPA at 448 pixels on 53,463 unlabelled images (EyePACS Kaggle 2015 training set, BRSET 1.0.2, DDR). Recipe and stopping epoch fixed before the run.
+1. **Adapt.** Continue training DINOv2 ViT-S/14 and ViT-B/14 with I-JEPA at 448 pixels on 53,463 unlabeled images (EyePACS Kaggle 2015 training set, BRSET 1.0.2, DDR). Recipe and stopping epoch fixed before the run.
 2. **Develop.** Compare each adapted model with its backbone and with published retinal models on five external datasets (APTOS 2019, DeepDRiD, IDRiD, SUSTech-SYSU, Messidor-2). Each experiment had a design document written before it ran.
 3. **Confirm.** Write down the models, the 12 primary comparisons and the pass rule. Then score the EyePACS Kaggle test set once.
 
@@ -118,7 +118,7 @@ The notebooks expect the datasets in a Google Drive layout described at the top 
 
 An AI system (Claude, Anthropic) wrote and tested these notebooks, drafted the design documents and results summaries, and prepared the first draft of the manuscript, all under the authors' direction. The authors decided what to run, ran the notebooks, reviewed the code, outputs and text, and take full responsibility for the content. The full statement is in the paper.
 
-## Licence and citation
+## License and citation
 
 Code and documentation are under the Apache License 2.0 (`LICENSE`). The saved scores are derived from the datasets above and are provided to verify the reported results. Please cite the paper:
 
