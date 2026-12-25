@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this code or these scores, please cite the repository (and the paper, once published)."
 title: "JEPA adaptation of DINOv2 for label-efficient detection of diabetic retinopathy: code, model scores and protocol files"
 type: software
-version: 1.0.0
-date-released: 2026-12-09
+version: 1.0.1
+date-released: 2026-12-24
 license: Apache-2.0
 repository-code: "https://github.com/avnish-deobhakta/jepa-retina-dr"
 identifiers:
